@@ -13,7 +13,15 @@ La liste des périphérique sera afficher sous la forme d'un tableau d'adresse.
 
 `sudo i2cget -y 1 adresse registre b`
 
-adresse = adresse du périphérique en héxadécimal,
+adresse = adresse du périphérique en héxadécimal, \n
 registre = adresse du registre en hexadécimal.
 
 Exemple: `sudo i2cget -y 1 0x48 0x01 b`
+
+## Ecrire dans un registre:
+
+`sudo i2cset -y 1 adresse registre valeur b`
+
+adresse = adresse du périphérique en héxadécimal,\n
+registre = adresse du registre en héxadécimal, \n
+valeur = valeur à écrire dans la case du registre à l'adresse du périphérique spécifié.
